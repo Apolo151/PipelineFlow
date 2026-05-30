@@ -1,0 +1,58 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #333;
+}
+
+.navbar .brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar nav a {
+  color: #888;
+  text-decoration: none;
+}
+
+.navbar nav a:hover {
+  color: #fff;
+}
+
+.main-content {
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.runs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.runs-table th,
+.runs-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #333;
+}
+
+.runs-table th {
+  color: #888;
+  font-weight: 500;
+}
+
+.error {
+  color: #f87171;
+}
