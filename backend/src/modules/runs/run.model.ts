@@ -36,6 +36,15 @@ const runSchema = new Schema(
   { timestamps: false },
 );
 
+runSchema.index({ experimentName: 1, 'hyperparameters.learning_rate': 1 });
+runSchema.index({ status: 1 });
+
+export type MetricPoint = {
+  epoch: number;
+  value: number;
+  timestamp?: Date;
+};
+
 export type RunDocument = InferSchemaType<typeof runSchema> & {
   _id: mongoose.Types.ObjectId;
 };

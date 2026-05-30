@@ -56,3 +56,86 @@
 .error {
   color: #f87171;
 }
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+
+.filter-bar label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.filter-bar input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #444;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: inherit;
+}
+
+.filter-bar button,
+.runs-actions button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #444;
+  border-radius: 4px;
+  background: #2a2a2a;
+  color: inherit;
+  cursor: pointer;
+}
+
+.filter-bar button:hover:not(:disabled),
+.runs-actions button:hover:not(:disabled) {
+  background: #333;
+}
+
+.runs-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.runs-actions {
+  margin-bottom: 1rem;
+}
+
+.runs-table a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.runs-table a:hover {
+  text-decoration: underline;
+}
+
+.hyperparameters ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hyperparameters li {
+  padding: 0.25rem 0;
+}
+
+.chart-block {
+  margin: 2rem 0;
+}
+
+.chart-block h2 {
+  text-transform: capitalize;
+  margin-bottom: 0.5rem;
+}
+
+.compare-meta {
+  color: #888;
+  margin-bottom: 1.5rem;
+}
